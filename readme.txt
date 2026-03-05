@@ -13,3 +13,13 @@ sudo php artisan route:clear
 sudo php artisan view:cache
 sudo php artisan serve
 
+---------------------------------------------
+
+npm run dev
+npm run build
+npx nuxi cleanup
+npm run dev
+
+
+
+
