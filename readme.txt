@@ -1,5 +1,4 @@
 
----- publick key git hub -- https://www.youtube.com/watch?v=SGQVb2YWE3A
 --necesari comand
 
 sudo php artisan cache:clear
